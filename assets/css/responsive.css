@@ -1,0 +1,148 @@
+/* Responsive Styles */
+
+/* --- Mobile (Untuk layar dengan lebar maksimal 768px) --- */
+@media (max-width: 768px) {
+
+    /* --- Mobile Header --- */
+    .main-header .container {
+        justify-content: space-between;
+    }
+
+    .mobile-controls {
+        display: flex;
+        align-items: center;
+        gap: 20px; /* Jarak antara ikon keranjang dan hamburger */
+    }
+
+    .cart-icon-mobile {
+        display: block;
+        color: #fff;
+        font-size: 22px;
+        position: relative;
+    }
+    
+    #cart-item-count-mobile {
+        position: absolute;
+        top: -8px;
+        right: -10px;
+        background-color: #c0a062;
+        color: #fff;
+        border-radius: 50%;
+        padding: 2px 6px;
+        font-size: 12px;
+        font-weight: bold;
+    }
+
+    .hamburger-menu {
+        display: block;
+    }
+
+    .main-nav {
+        display: none !important;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #000;
+        flex-direction: column;
+        width: 100%;
+        z-index: 1000;
+        border-top: 1px solid #222;
+    }
+
+    .main-nav.is-active {
+        display: flex !important;
+    }
+
+    .main-nav a {
+        padding: 15px;
+        text-align: center;
+        border-bottom: 1px solid #222;
+        width: 100%;
+        color: #fff;
+    }
+    
+    .main-nav a:hover {
+        background-color: #111;
+    }
+
+    /* --- Cart Page Responsive Styles (Mobile) --- */
+    .cart-layout {
+        display: flex !important;
+        flex-direction: column !important;
+    }
+
+    .cart-items-list,
+    .cart-summary-box {
+        width: 100% !important;
+        margin-bottom: 30px;
+    }
+
+    .cart-item-card {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center;
+        padding: 15px;
+        position: relative;
+    }
+
+    /* --- Contact Page (FIXED & ENHANCED) --- */
+    .contact-grid-v2 {
+        display: flex;
+        flex-direction: column;
+        gap: 20px; /* Mengurangi jarak antar box */
+    }
+
+    .contact-info-v2,
+    .contact-form-v2 {
+        background-color: #1c1c1c;
+        padding: 20px; /* Mengurangi padding agar tidak terlalu lebar di HP */
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Memastikan teks panjang seperti email tidak menyebabkan overflow */
+    .contact-details-v2 span,
+    .contact-details-v2 a {
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+    }
+
+    .contact-info-v2 {
+        margin-bottom: 0; /* Dihapus karena sudah diatur oleh 'gap' */
+    }
+
+    .hero-title-v2 {
+        font-size: 2.5rem; /* Sedikit mengecilkan judul di mobile */
+    }
+}
+
+/* --- Desktop/Tablet Styles --- */
+@media (min-width: 769px) {
+
+    /* Sembunyikan kontrol mobile di desktop */
+    .mobile-controls {
+        display: none !important;
+    }
+
+    .hamburger-menu {
+        display: none !important;
+    }
+
+    .main-nav {
+        display: flex !important;
+        position: static;
+        flex-direction: row;
+        align-items: center;
+        width: auto;
+        background-color: transparent;
+        border-top: none;
+    }
+
+    .main-nav a {
+        border-bottom: none;
+        padding: 0 15px;
+        width: auto;
+    }
+}

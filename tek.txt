@@ -1,0 +1,12 @@
+login
+
+http://localhost/senthic-official/erp/ 
+
+login
+
+Email: admin@senthic.com
+Password: admin123
+
+http://localhost/senthic-official/erp/login.php
+
+http://localhost/senthic-official/erp/setup_database.php
